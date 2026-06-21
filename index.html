@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/tailwind-all.min.css" />
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 00.5s, transform 00.5s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+    <script src="js/icon.js" type="module"></script>
+    <title>Beauty Spot</title>
+</head>
+
+<body class="bg-pink-200 text-pink-900 fade-in select-none">
+    <header>
+        <div
+            class="p-3 w-full border-b-2 border-pink-500 md:px-20 fade-in flex items-center justify-between h-16 bg-pink-100 shadow-md">
+            <p class="font-bold text-2xl">
+                <icon name="makeUp"></icon>Beauty Spot
+            </p>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex flex-row items-center gap-4 ">
+                <a href="#pricing" class="hover:text-pink-600 transition flex items-center gap-2">
+                    <icon name="dollar-sign"></icon>Pricing
+                </a>
+                <a href="" target="_blank" class="hover:text-pink-600 transition flex items-center gap-2">
+                    <icon name="facebook"></icon>Facebook
+                </a>
+                <a href="https://wa.me/27611318711" target="_blank"
+                    class="flex items-center bg-pink-500 py-2 px-2 text-white rounded-full hover:bg-pink-700 transition gap-3">
+                    <icon name="mail"></icon>Contact Us
+                </a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2" id="navMenuBtn">
+                <icon name="menu"></icon>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <nav id="mobileNav"
+            class="hidden md:hidden flex items-center flex-col gap-4 p-4 bg-pink-100 border-t-2 border-pink-500 shadow-md">
+            <a href="#pricing" class="hover:text-pink-600 transition flex items-center gap-2">
+                <icon name="dollar-sign"></icon>Pricing
+            </a>
+            <a href="" target="_blank" class="hover:text-pink-600 transition flex items-center gap-2">
+                <icon name="facebook"></icon>Facebook
+            </a>
+            <button type="button"
+                class="bg-pink-500 py-2 px-4 flex items-center rounded-full mt-2 text-white hover:bg-pink-700 transition gap-3"
+                onclick="window.open('_blank', '')">
+                <icon name="mail"></icon>Contact Us
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen w-full overflow-hidden text-white">
+            <div class="absolute inset-0 bg-cover bg-center brightness-75"
+                style="background-image: url('assets/shari-sirotnak-oM5YoMhTf8E-unsplash.jpg'); filter: blur(3px);">
+            </div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full px-6 text-center">
+                <h1 class="text-3xl sm:text-4xl font-bold">Welcome to</h1>
+                <span class="text-4xl sm:text-5xl font-extrabold text-pink-500 drop-shadow-lg">Beauty Spot</span>
+                <p class="mt-4 max-w-2xl text-base sm:text-lg text-red-500 shadow-xl text-lg">
+                    Step into elegance at Beauty Spot — where timeless style meets modern flair. Discover expert care,
+                    luxurious
+                    treatments, and radiant transformations in a space designed to celebrate your unique beauty.
+                </p>
+                <button type="button"
+                    class="bg-pink-500 py-2 flex items-center px-4 rounded-full mt-2 hover:bg-pink-700 transition gap-3"
+                    onclick="window.open('https:/\/wa.me/27611318711', '_blank')">
+                    <icon name="mail"></icon>Contact Us
+                </button>
+            </div>
+        </section>
+
+        <section>
+            <p class="text-center m-5">Want a morden affordable hairstyle <a href="https://wa.me/27611318711"
+                    target="_blank" class="underline">Contact Us</a></p>
+            <div class="flex flex-col md:flex-row items-center gap-4 justify-center p-4">
+                <img src="assets/IMG-20251107-WA0000.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
+                <img src="assets/IMG-20251107-WA0003.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
+                <img src="assets/IMG-20251107-WA0002.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
+            </div>
+            <div class="flex-row hidden md:flex items-center gap-4 justify-center p-4">
+                <img src="assets/IMG-20251107-WA0004.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
+                <img src="assets/IMG-20251107-WA0005.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
+            </div>
+        </section>
+        <hr class="border-2 border-pink-500 mt-10">
+        <!-- Pricing Section -->
+        <section id="pricing" class="mt-10">
+            <h2 class="text-pink-500 text-4xl text-center font-light">Pricing</h2>
+            <table class="mx-auto border-2 border-pink-500 m-3 md:w-4/5 bg-pink-300 fade-in">
+                <thead>
+                    <td class="p-3 border border-pink-500 w-1/2 text-lg md:text-2xl font-bold text-center">Hairstyle
+                    </td>
+                    <td class="p-3 border border-pink-500 w-1/2 text-lg md:text-2xl font-bold text-center">Price (in
+                        Rands)</td>
+                </thead>
+                <tr>
+                    <td class="border border-pink-500 p-2">Knotless Braids</td>
+                    <td class="border border-pink-500 p-2">500</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Goddess Braids</td>
+                    <td class="border border-pink-500 p-2">550 - 600</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Tribal Braids</td>
+                    <td class="border border-pink-500 p-2">450</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Goddess Tribal</td>
+                    <td class="border border-pink-500 p-2">500 - 550</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Straight Up</td>
+                    <td class="border border-pink-500 p-2">400</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Goddess Straight Up</td>
+                    <td class="border border-pink-500 p-2">450</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Straight Back</td>
+                    <td class="border border-pink-500 p-2">250 (Short) - 300 (Long)</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Goddess Straight Back</td>
+                    <td class="border border-pink-500 p-2">350</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">French Curls</td>
+                    <td class="border border-pink-500 p-2">600</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Goddess</td>
+                    <td class="border border-pink-500 p-2">650 - 700</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Butterfly Locks</td>
+                    <td class="border border-pink-500 p-2">600</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Koroba Braids</td>
+                    <td class="border border-pink-500 p-2">550</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Freehand </td>
+                    <td class="border border-pink-500 p-2">100, 150 & 200 <span class="hidden md:inline">Depending With
+                            Size &
+                            Style</span></td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Hair Relaxing</td>
+                    <td class="border border-pink-500 p-2">From 150</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Sculp Treatment</td>
+                    <td class="border border-pink-500 p-2">100</td>
+                </tr>
+                <tr>
+                    <td class="border border-pink-500 p-2">Ponytails</td>
+                    <td class="border border-pink-500 p-2">From 300</td>
+                </tr>
+            </table>
+            <p class="text-lg text-center p-3">All the above prices include hairpiece and free hair wash</p>
+        </section>
+    </main>
+
+    <footer class="border-t-2 border-pink-500 py-4 text-center text-sm text-pink-700 bg-pink-200">
+        Address: <address class="">171 Lilian Ngoyi Street, Pretoria Central, Pretoria, South Africa <br> <br></address>
+        <a href="https://wa.me/27611318711" target="_blank" class="underline text-lg">Contact Us</a><br><br>
+        &copy; <span class="year">2023</span> Beauty Spot. All rights reserved.
+    </footer>
+
+    <script src="js/index.js" type="module"></script>
+</body>
+
+</html>
