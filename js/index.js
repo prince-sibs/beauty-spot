@@ -13,6 +13,7 @@ mobileNav?.querySelectorAll('a').forEach((link) => {
     mobileNav.classList.remove('open');
     menuButton.classList.remove('active');
     menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Open menu');
   });
 });
 
