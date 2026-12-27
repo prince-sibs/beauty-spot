@@ -1,193 +1,184 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/index.css" />
-    <link rel="stylesheet" href="css/tailwind-all.min.css" />
-    <style>
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 00.5s, transform 00.5s;
-        }
-
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
-    <script src="js/icon.js" type="module"></script>
-    <title>Beauty Spot</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Beauty Spot — protective styling, braids, relaxers and hair treatments in Pretoria Central." />
+  <title>Beauty Spot | Pretoria Hair Salon</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%231b1b19%22/><text x=%2232%22 y=%2239%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22%23f3efe6%22>BS</text></svg>" />
+  <link rel="stylesheet" href="css/index.css" />
 </head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Beauty Spot home">
+      <span class="brand-mark">BS</span>
+      <span>Beauty Spot</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <a class="header-book" href="https://wa.me/27611318711" target="_blank" rel="noopener">
+      Book appointment
+      <span aria-hidden="true">↗</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
 
-<body class="bg-pink-200 text-pink-900 fade-in select-none">
-    <header>
-        <div
-            class="p-3 w-full border-b-2 border-pink-500 md:px-20 fade-in flex items-center justify-between h-16 bg-pink-100 shadow-md">
-            <p class="font-bold text-2xl">
-                <icon name="makeUp"></icon>Beauty Spot
-            </p>
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex flex-row items-center gap-4 ">
-                <a href="#pricing" class="hover:text-pink-600 transition flex items-center gap-2">
-                    <icon name="dollar-sign"></icon>Pricing
-                </a>
-                <a href="" target="_blank" class="hover:text-pink-600 transition flex items-center gap-2">
-                    <icon name="facebook"></icon>Facebook
-                </a>
-                <a href="https://wa.me/27611318711" target="_blank"
-                    class="flex items-center bg-pink-500 py-2 px-2 text-white rounded-full hover:bg-pink-700 transition gap-3">
-                    <icon name="mail"></icon>Contact Us
-                </a>
-            </nav>
-            <!-- Mobile Menu Button -->
-            <button class="md:hidden p-2" id="navMenuBtn">
-                <icon name="menu"></icon>
-            </button>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#visit">Visit us</a>
+    <a class="mobile-book" href="https://wa.me/27611318711" target="_blank" rel="noopener">Book on WhatsApp</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Pretoria Central · Hair studio</p>
+        <h1 id="hero-title">Hair that feels<br /><em>like you.</em></h1>
+        <p class="hero-lead">Thoughtful braids, effortless protection and polished finishes — created with care at Beauty Spot.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="https://wa.me/27611318711" target="_blank" rel="noopener">Book your appointment <span>↗</span></a>
+          <a class="text-link" href="#pricing">View price list <span>↓</span></a>
         </div>
-        <!-- Mobile Nav -->
-        <nav id="mobileNav"
-            class="hidden md:hidden flex items-center flex-col gap-4 p-4 bg-pink-100 border-t-2 border-pink-500 shadow-md">
-            <a href="#pricing" class="hover:text-pink-600 transition flex items-center gap-2">
-                <icon name="dollar-sign"></icon>Pricing
-            </a>
-            <a href="" target="_blank" class="hover:text-pink-600 transition flex items-center gap-2">
-                <icon name="facebook"></icon>Facebook
-            </a>
-            <button type="button"
-                class="bg-pink-500 py-2 px-4 flex items-center rounded-full mt-2 text-white hover:bg-pink-700 transition gap-3"
-                onclick="window.open('_blank', '')">
-                <icon name="mail"></icon>Contact Us
-            </button>
-        </nav>
-    </header>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrap">
+          <img src="assets/IMG-20251107-WA0000.jpg" alt="Intricate braided hairstyle" />
+        </div>
+        <div class="hero-note">
+          <strong>Locally loved</strong>
+          <span>Pretoria Central</span>
+        </div>
+        <div class="hero-seal" aria-hidden="true">
+          <span>BEAUTY SPOT · EST. 2023 ·</span>
+        </div>
+      </div>
+    </section>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="relative h-screen w-full overflow-hidden text-white">
-            <div class="absolute inset-0 bg-cover bg-center brightness-75"
-                style="background-image: url('assets/shari-sirotnak-oM5YoMhTf8E-unsplash.jpg'); filter: blur(3px);">
-            </div>
-            <div class="relative z-10 flex flex-col items-center justify-center h-full px-6 text-center">
-                <h1 class="text-3xl sm:text-4xl font-bold">Welcome to</h1>
-                <span class="text-4xl sm:text-5xl font-extrabold text-pink-500 drop-shadow-lg">Beauty Spot</span>
-                <p class="mt-4 max-w-2xl text-base sm:text-lg text-red-500 shadow-xl text-lg">
-                    Step into elegance at Beauty Spot — where timeless style meets modern flair. Discover expert care,
-                    luxurious
-                    treatments, and radiant transformations in a space designed to celebrate your unique beauty.
-                </p>
-                <button type="button"
-                    class="bg-pink-500 py-2 flex items-center px-4 rounded-full mt-2 hover:bg-pink-700 transition gap-3"
-                    onclick="window.open('https:/\/wa.me/27611318711', '_blank')">
-                    <icon name="mail"></icon>Contact Us
-                </button>
-            </div>
-        </section>
+    <section class="ticker" aria-label="Salon highlights">
+      <div class="ticker-track">
+        <span>Protective styles</span><b>✦</b>
+        <span>Expert braiding</span><b>✦</b>
+        <span>Free hair wash</span><b>✦</b>
+        <span>Affordable care</span><b>✦</b>
+        <span>Protective styles</span><b>✦</b>
+        <span>Expert braiding</span>
+      </div>
+    </section>
 
-        <section>
-            <p class="text-center m-5">Want a morden affordable hairstyle <a href="https://wa.me/27611318711"
-                    target="_blank" class="underline">Contact Us</a></p>
-            <div class="flex flex-col md:flex-row items-center gap-4 justify-center p-4">
-                <img src="assets/IMG-20251107-WA0000.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
-                <img src="assets/IMG-20251107-WA0003.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
-                <img src="assets/IMG-20251107-WA0002.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
-            </div>
-            <div class="flex-row hidden md:flex items-center gap-4 justify-center p-4">
-                <img src="assets/IMG-20251107-WA0004.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
-                <img src="assets/IMG-20251107-WA0005.jpg" alt="" class="h-64 w-64 rounded-full fade-in">
-            </div>
-        </section>
-        <hr class="border-2 border-pink-500 mt-10">
-        <!-- Pricing Section -->
-        <section id="pricing" class="mt-10">
-            <h2 class="text-pink-500 text-4xl text-center font-light">Pricing</h2>
-            <table class="mx-auto border-2 border-pink-500 m-3 md:w-4/5 bg-pink-300 fade-in">
-                <thead>
-                    <td class="p-3 border border-pink-500 w-1/2 text-lg md:text-2xl font-bold text-center">Hairstyle
-                    </td>
-                    <td class="p-3 border border-pink-500 w-1/2 text-lg md:text-2xl font-bold text-center">Price (in
-                        Rands)</td>
-                </thead>
-                <tr>
-                    <td class="border border-pink-500 p-2">Knotless Braids</td>
-                    <td class="border border-pink-500 p-2">500</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Goddess Braids</td>
-                    <td class="border border-pink-500 p-2">550 - 600</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Tribal Braids</td>
-                    <td class="border border-pink-500 p-2">450</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Goddess Tribal</td>
-                    <td class="border border-pink-500 p-2">500 - 550</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Straight Up</td>
-                    <td class="border border-pink-500 p-2">400</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Goddess Straight Up</td>
-                    <td class="border border-pink-500 p-2">450</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Straight Back</td>
-                    <td class="border border-pink-500 p-2">250 (Short) - 300 (Long)</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Goddess Straight Back</td>
-                    <td class="border border-pink-500 p-2">350</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">French Curls</td>
-                    <td class="border border-pink-500 p-2">600</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Goddess</td>
-                    <td class="border border-pink-500 p-2">650 - 700</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Butterfly Locks</td>
-                    <td class="border border-pink-500 p-2">600</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Koroba Braids</td>
-                    <td class="border border-pink-500 p-2">550</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Freehand </td>
-                    <td class="border border-pink-500 p-2">100, 150 & 200 <span class="hidden md:inline">Depending With
-                            Size &
-                            Style</span></td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Hair Relaxing</td>
-                    <td class="border border-pink-500 p-2">From 150</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Sculp Treatment</td>
-                    <td class="border border-pink-500 p-2">100</td>
-                </tr>
-                <tr>
-                    <td class="border border-pink-500 p-2">Ponytails</td>
-                    <td class="border border-pink-500 p-2">From 300</td>
-                </tr>
-            </table>
-            <p class="text-lg text-center p-3">All the above prices include hairpiece and free hair wash</p>
-        </section>
-    </main>
+    <section class="services section" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Styles made for<br /><em>every mood.</em></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <h3>Braids & twists</h3>
+          <p>Knotless, tribal, goddess and butterfly styles with a finish that lasts.</p>
+          <a href="https://wa.me/27611318711" target="_blank" rel="noopener" aria-label="Book braids">↗</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">02</span>
+          <h3>Natural styles</h3>
+          <p>Straight backs, cornrows and ponytails shaped with care and precision.</p>
+          <a href="https://wa.me/27611318711" target="_blank" rel="noopener" aria-label="Book natural styles">↗</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <h3>Care & treatments</h3>
+          <p>Hair relaxing and scalp treatments that support healthy, comfortable styling.</p>
+          <a href="https://wa.me/27611318711" target="_blank" rel="noopener" aria-label="Book hair treatment">↗</a>
+        </article>
+      </div>
+    </section>
 
-    <footer class="border-t-2 border-pink-500 py-4 text-center text-sm text-pink-700 bg-pink-200">
-        Address: <address class="">171 Lilian Ngoyi Street, Pretoria Central, Pretoria, South Africa <br> <br></address>
-        <a href="https://wa.me/27611318711" target="_blank" class="underline text-lg">Contact Us</a><br><br>
-        &copy; <span class="year">2023</span> Beauty Spot. All rights reserved.
-    </footer>
+    <section class="gallery-section" id="gallery">
+      <div class="gallery-heading section">
+        <div class="reveal">
+          <p class="eyebrow">Our work</p>
+          <h2>From the <em>chair.</em></h2>
+        </div>
+        <a class="text-link reveal" href="https://wa.me/27611318711" target="_blank" rel="noopener">Get a style <span>↗</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-tall reveal">
+          <img src="assets/IMG-20251107-WA0002.jpg" alt="Detailed patterned braids" loading="lazy" />
+          <figcaption>Patterned braids</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/IMG-20251107-WA0003.jpg" alt="Long blonde braids" loading="lazy" />
+          <figcaption>Soft goddess</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/IMG-20251107-WA0004.jpg" alt="Elegant braided updo" loading="lazy" />
+          <figcaption>Statement updo</figcaption>
+        </figure>
+        <figure class="gallery-item gallery-wide reveal">
+          <img src="assets/IMG-20251107-WA0006.jpg" alt="Curly finished hairstyle" loading="lazy" />
+          <figcaption>Curly finish</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <script src="js/index.js" type="module"></script>
+    <section class="pricing section" id="pricing">
+      <div class="pricing-heading reveal">
+        <p class="eyebrow">The price list</p>
+        <h2>Choose your<br /><em>look.</em></h2>
+        <p>All prices include a free hair wash and hairpiece where listed.</p>
+      </div>
+      <div class="price-list reveal">
+        <div class="price-row"><span>Knotless Braids</span><strong>R500</strong></div>
+        <div class="price-row"><span>Goddess Braids</span><strong>R550–600</strong></div>
+        <div class="price-row"><span>Tribal Braids</span><strong>R450</strong></div>
+        <div class="price-row"><span>Goddess Tribal</span><strong>R500–550</strong></div>
+        <div class="price-row"><span>Straight Up</span><strong>R400</strong></div>
+        <div class="price-row"><span>Goddess Straight Up</span><strong>R450</strong></div>
+        <div class="price-row"><span>Straight Back</span><strong>R250–300</strong></div>
+        <div class="price-row"><span>Goddess Straight Back</span><strong>R350</strong></div>
+        <div class="price-row"><span>French Curls</span><strong>R600</strong></div>
+        <div class="price-row"><span>Goddess</span><strong>R650–700</strong></div>
+        <div class="price-row"><span>Butterfly Locks</span><strong>R600</strong></div>
+        <div class="price-row"><span>Koroba Braids</span><strong>R550</strong></div>
+        <div class="price-row"><span>Freehand</span><strong>R100–200</strong></div>
+        <div class="price-row"><span>Hair Relaxing</span><strong>From R150</strong></div>
+        <div class="price-row"><span>Scalp Treatment</span><strong>R100</strong></div>
+        <div class="price-row"><span>Ponytails</span><strong>From R300</strong></div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-copy reveal">
+        <p class="eyebrow">Come say hello</p>
+        <h2>Ready for a<br /><em>fresh look?</em></h2>
+        <a class="button button-light" href="https://wa.me/27611318711" target="_blank" rel="noopener">Book on WhatsApp <span>↗</span></a>
+      </div>
+      <address class="visit-details reveal">
+        <div>
+          <span>Find us</span>
+          <p>171 Lilian Ngoyi Street<br />Pretoria Central<br />Pretoria, South Africa</p>
+        </div>
+        <div>
+          <span>Call or message</span>
+          <a href="tel:+27611318711">+27 61 131 8711</a>
+        </div>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">BS</span><span>Beauty Spot</span></a>
+    <p>© <span class="year">2026</span> Beauty Spot</p>
+    <a href="https://wa.me/27611318711" target="_blank" rel="noopener">WhatsApp ↗</a>
+  </footer>
+
+  <script src="js/index.js" type="module"></script>
 </body>
-
 </html>

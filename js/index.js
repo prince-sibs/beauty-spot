@@ -1,32 +1,32 @@
-const navBtn = document.getElementById('navMenuBtn');
-const iconEl = navBtn.children[0];
-const mobileNav = document.getElementById('mobileNav');
+const menuButton = document.querySelector('.menu-button');
+const mobileNav = document.querySelector('.mobile-nav');
 
-console.log(iconEl);
-
-navBtn.addEventListener('click', () => {
-  const isMobileHidden = mobileNav?.classList.toggle('hidden');
-  const shouldShowCloseIcon = !isMobileHidden;
-  shouldShowCloseIcon ? iconEl.icon.add("x") : iconEl.icon.add("user")
-  if (shouldShowCloseIcon) {
-    iconEl.icon.add("x");
-} else {
-    iconEl.icon.add("menu");
-}
+menuButton?.addEventListener('click', () => {
+  const isOpen = mobileNav.classList.toggle('open');
+  menuButton.classList.toggle('active', isOpen);
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
 });
 
-document.querySelectorAll(".year").forEach(yearEl => {
-    yearEl.innerHTML = new Date().getFullYear();
+mobileNav?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    menuButton.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
 });
 
-const elements = document.querySelectorAll('.fade-in');
+document.querySelectorAll('.year').forEach((year) => {
+  year.textContent = new Date().getFullYear();
+});
 
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
       entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
     }
   });
-});
+}, { threshold: 0.12 });
 
-elements.forEach((el) => observer.observe(el));
+document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
